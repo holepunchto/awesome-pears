@@ -103,32 +103,68 @@ Reference applications exploring peer-to-peer application delivery in various sc
 
 Applications deployed with Pear CLI by independent makers. For project-specific details, support, and updates, refer to the respective project documentation and maintainers. These links are examples of community work; the projects are managed by their respective makers.
 
-* [Capy](https://capy.ciranda.dev)
-  * [Releases & Issues](https://github.com/ciranda-dev/capy-releases)
-* [Mirall](https://mirall.app)
-  * [Desktop Repo](https://github.com/ok/mirall)
-* [Pear Draw](https://github.com/stickyburn/pear-draw)
-* [PearCal](https://peerloomllc.com/pearcal/)
-  * [Desktop & Mobile Repo](https://github.com/peerloomllc/pearcal-native)
-* [PearCinema](https://peerloomllc.com/pearcinema/)
-  * [Mobile & Host Repo](https://github.com/peerloomllc/pearcinema)
-* [PearCircle](https://peerloomllc.com/pearcircle/)
-  * [Mobile Repo](https://github.com/peerloomllc/pearcircle)
-* [PearDrop](https://peardrop.online)
-  * [Desktop Repo](https://github.com/geordangesink/PearDrop-Desktop)
-  * [Mobile Repo](https://github.com/geordangesink/PearDrop-Mobile)
-* [PearGuard](https://peerloomllc.com/pearguard/)
-  * [Desktop & Mobile Repo](https://github.com/peerloomllc/pearguard)
-* [PearList](https://peerloomllc.com/pearlist/)
-  * [Mobile Repo](https://github.com/peerloomllc/pearlist)
-* [PearOffice](https://peerloomllc.com/pearoffice/)
-  * [Desktop & Mobile Repo](https://github.com/peerloomllc/pearoffice)
-* [PearPetal](https://peerloomllc.com/pearpetal/)
-  * [Mobile Repo](https://github.com/peerloomllc/pearpetal)
-* [PearTune](https://peerloomllc.com/peartune/)
-  * [Mobile & Host Repo](https://github.com/peerloomllc/peartune)
-* [PeerLoom Seeder](https://peerloomllc.com/seeder/)
-  * [Desktop & Server Repo](https://github.com/peerloomllc/peerloom-seeder)
+<!--
+Adding an app? Keep the list alphabetical and copy one row:
+  - one desktop screenshot at height="160", or two phone screenshots side by side at height="110",
+    linked from your own repo or site
+  - app name linked to its homepage, then one or two sentences on what it does
+  - repo links on the last line
+-->
+
+<table>
+<tr>
+<td align="center" width="290"><img src="https://capy.ciranda.dev/video/capy-demo-poster.webp" height="160" alt="Capy call between a computer and a phone"></td>
+<td><b><a href="https://capy.ciranda.dev">Capy</a></b><br>Peer-to-peer meeting rooms: private calls with notes made on your own device. No accounts, and no servers that can read them.<br><sub><a href="https://github.com/ciranda-dev/capy-releases">Releases &amp; Issues</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/ok/mirall/main/docs/media/hero-light.webp" height="160" alt="Mirall space with shared files, transfer progress and members"></td>
+<td><b><a href="https://mirall.app">Mirall</a></b><br>Secure large file transfer: terabyte-scale files move directly between devices in private, end-to-end encrypted spaces. No cloud, no accounts.<br><sub><a href="https://github.com/ok/mirall">Desktop Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/stickyburn/pear-draw/master/assets/ui-1.webp" height="160" alt="Pear Draw canvas with a hand-drawn diagram"></td>
+<td><b><a href="https://github.com/stickyburn/pear-draw">Pear Draw</a></b><br>Infinite canvas, private and peer-to-peer: local-first, live cursors, no registration.<br><sub><a href="https://github.com/stickyburn/pear-draw">Desktop Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/pearcal-native/master/metadata/android/screenshots/Pixel_9_Pro_Framed/light/scene-1.png" height="110" alt="PearCal month view"> <img src="https://raw.githubusercontent.com/peerloomllc/pearcal-native/master/metadata/android/screenshots/Pixel_9_Pro_Framed/light/scene-3.png" height="110" alt="PearCal group sharing"></td>
+<td><b><a href="https://peerloomllc.com/pearcal/">PearCal</a></b><br>Shared group calendars that sync directly between devices. Offline-first, with reminders, recurring events and <code>.ics</code> import and export.<br><sub><a href="https://github.com/peerloomllc/pearcal-native">Desktop &amp; Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/pearcinema/master/metadata/zapstore/01-android-01-library.webp" height="110" alt="PearCinema film library"> <img src="https://raw.githubusercontent.com/peerloomllc/pearcinema/master/metadata/zapstore/04-android-05-player.webp" height="110" alt="PearCinema player"></td>
+<td><b><a href="https://peerloomllc.com/pearcinema/">PearCinema</a></b><br>Your self-hosted films and TV, playable anywhere: a peer-to-peer video player for Jellyfin, Emby or a plain folder. No port forwarding, no VPN, no account.<br><sub><a href="https://github.com/peerloomllc/pearcinema">Mobile &amp; Host Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://peerloomllc.com/assets/shot-pearcircle-1.jpg" height="110" alt="PearCircle map with family members"> <img src="https://peerloomllc.com/assets/shot-pearcircle-2.jpg" height="110" alt="PearCircle members and saved places"></td>
+<td><b><a href="https://peerloomllc.com/pearcircle/">PearCircle</a></b><br>Private live location sharing with the people in your circles, with places, geofences and trips. No accounts, no tracking.<br><sub><a href="https://github.com/peerloomllc/pearcircle">Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/geordangesink/PearDrop-Desktop/main/renderer/assets/logo.png" height="96" alt="PearDrop logo"></td>
+<td><b><a href="https://peardrop.online">PearDrop</a></b><br>Direct file sharing: choose your files, share one invite link, and transfer peer to peer. No account.<br><sub><a href="https://github.com/geordangesink/PearDrop-Desktop">Desktop Repo</a> · <a href="https://github.com/geordangesink/PearDrop-Mobile">Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/pearguard/main/metadata/android/screenshots/Pixel_9_Pro_Framed/light/scene-2.png" height="110" alt="PearGuard rules"> <img src="https://raw.githubusercontent.com/peerloomllc/pearguard/main/metadata/android/screenshots/Pixel_9_Pro_Framed/light/scene-4.png" height="110" alt="PearGuard usage"></td>
+<td><b><a href="https://peerloomllc.com/pearguard/">PearGuard</a></b><br>Parental controls without a company in the middle: a parent device manages screen time and app access on a child device directly.<br><sub><a href="https://github.com/peerloomllc/pearguard">Desktop &amp; Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/pearlist/master/metadata/android/screenshots/Pixel_9_Framed/light/scene-1.png" height="110" alt="PearList lists in a household space"> <img src="https://raw.githubusercontent.com/peerloomllc/pearlist/master/metadata/android/screenshots/Pixel_9_Framed/light/scene-2.png" height="110" alt="PearList grocery list"></td>
+<td><b><a href="https://peerloomllc.com/pearlist/">PearList</a></b><br>Shared household lists for groceries, to-dos and chores, kept in sync across everyone's phones. Groceries are sorted into store aisles on the device.<br><sub><a href="https://github.com/peerloomllc/pearlist">Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/pearoffice/main/metadata/store/desktop/02-sheet.png" height="160" alt="PearOffice spreadsheet with a chart"></td>
+<td><b><a href="https://peerloomllc.com/pearoffice/">PearOffice</a></b><br>Spreadsheets, documents and slides you share and edit together live, device to device.<br><sub><a href="https://github.com/peerloomllc/pearoffice">Desktop &amp; Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/pearpetal/main/metadata/android/screenshots/Pixel_9_Framed/light/scene-1.png" height="110" alt="PearPetal petal dial"> <img src="https://raw.githubusercontent.com/peerloomllc/pearpetal/main/metadata/android/screenshots/Pixel_9_Framed/light/scene-2.png" height="110" alt="PearPetal month view"></td>
+<td><b><a href="https://peerloomllc.com/pearpetal/">PearPetal</a></b><br>Private cycle and fertility tracking with on-device predictions, and partner sharing limited to exactly what you choose.<br><sub><a href="https://github.com/peerloomllc/pearpetal">Mobile Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/peartune/master/metadata/store/android/scene-2.webp" height="110" alt="PearTune album library"> <img src="https://raw.githubusercontent.com/peerloomllc/peartune/master/metadata/store/android/scene-4.webp" height="110" alt="PearTune device pairing"></td>
+<td><b><a href="https://peerloomllc.com/peartune/">PearTune</a></b><br>Your self-hosted music, playable anywhere: a peer-to-peer music player for Navidrome, Jellyfin or a plain folder. No port forwarding, no VPN, no account.<br><sub><a href="https://github.com/peerloomllc/peartune">Mobile &amp; Host Repo</a></sub></td>
+</tr>
+<tr>
+<td align="center" width="290"><img src="https://raw.githubusercontent.com/peerloomllc/peerloom-seeder/main/docs/img/dashboard-light.png" height="160" alt="PeerLoom Seeder dashboard"></td>
+<td><b><a href="https://peerloomllc.com/seeder/">PeerLoom Seeder</a></b><br>An always-on blind seeder that keeps your PeerLoom apps in sync while your phones sleep. It never holds a space's encryption key.<br><sub><a href="https://github.com/peerloomllc/peerloom-seeder">Desktop &amp; Server Repo</a></sub></td>
+</tr>
+</table>
 
 ## Learning Resources
 
